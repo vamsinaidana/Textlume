@@ -1,0 +1,163 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Textlume- User-Direction</title>
+ 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#040541,#08054c);
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+}
+
+.container{
+max-width:900px;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+color:#4f46e5;
+margin-bottom:15px;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:30px;
+font-size:18px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#f9fafc;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card i{
+font-size:24px;
+color:#4f46e5;
+margin-bottom:10px;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#333;
+}
+
+.card p{
+color:#555;
+line-height:1.6;
+font-size:15px;
+}
+
+@media(max-width:600px){
+
+.container{
+padding:25px;
+}
+
+.subtitle{
+font-size:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1> Keyword Driven Content Generator</h1>
+<p class="subtitle">
+Generate articles, blogs, or emails instantly using keywords.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa-solid fa-key"></i>
+<h3>Enter Keywords</h3>
+<p>
+Users can enter keywords such as Web Development, Digital Marketing, or Artificial Intelligence to define the topic.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-layer-group"></i>
+<h3>Select Content Type</h3>
+<p>
+Choose the type of content you want to generate like Article, Blog, or Email based on your requirement.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-list"></i>
+<h3>Choose Number of Lines</h3>
+<p>
+Users can select how many lines of content they want to generate for their topic.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+<h3>Generate Content</h3>
+<p>
+Click the Generate Content button to automatically create content based on the selected options.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-pen"></i>
+<h3>Edit Content</h3>
+<p>
+The generated content appears in an editable area where users can modify the text if needed.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-file-pdf"></i>
+<h3>Copy or Download</h3>
+<p>
+Users can copy the generated content or download it as a PDF for future use.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
